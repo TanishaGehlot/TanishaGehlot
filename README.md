@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Tanisha Gehlot 👋
 
-<!--
-**TanishaGehlot/TanishaGehlot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science student at PIEMR, Indore (2024–2028).
+I'm building my foundation in C and C++ and looking for software internships.
 
-Here are some ideas to get you started:
+## 💻 Skills
+C · C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Learning
+- Infosys Springboard courses
+- Prompt engineering workshop
+- CODESTORM online hackathon (participant)
+
+## 🎯 Beyond Code
+- NCC Air Wing Cadet
+- 10m air rifle shooter
+- Taekwondo
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/tanishagehlot-46513b3a2)
